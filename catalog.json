@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "title": "Udemy 繁中字幕：行動開發／遊戲／3D 圖學",
+  "courses": [
+    {
+      "courseId": "3582606",
+      "slug": "learn-how-to-create-a-2d-tower-defense-game-in-unity-2020",
+      "title": "Learn how to create a 2D Tower Defense Game in Unity",
+      "language": "zh-Hant",
+      "version": "1.0.0",
+      "counts": {
+        "videos": 54,
+        "articles": 11,
+        "cues": 5301
+      },
+      "package": {
+        "url": "https://github.com/weber87na/udemy-subs-game-3d/releases/download/course-3582606-v1.0.0/course-3582606-zh-Hant-v1.0.0.zip",
+        "sha256": "e4d2e115eb0e631bbe5bc5de132168d6dae1f032b2057306c2769475ef70ef21",
+        "bytes": 324758
+      }
+    }
+  ]
+}

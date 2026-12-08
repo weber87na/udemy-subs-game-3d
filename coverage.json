@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "courses": [
+    {
+      "courseId": "3582606",
+      "title": "Learn how to create a 2D Tower Defense Game in Unity",
+      "videos": 54,
+      "translated": 54,
+      "articles": 11,
+      "cues": 5301,
+      "durationSeconds": 28386.87,
+      "pending": []
+    }
+  ],
+  "videos": 54,
+  "cues": 5301,
+  "translator": "Codex",
+  "translationApiUsed": false
+}

@@ -1,0 +1,571 @@
+{
+  "schemaVersion": 1,
+  "packId": "udemy:3582606:zh-Hant",
+  "version": "1.0.0",
+  "course": {
+    "courseId": "3582606",
+    "slug": "learn-how-to-create-a-2d-tower-defense-game-in-unity-2020",
+    "title": "Learn how to create a 2D Tower Defense Game in Unity",
+    "language": "zh-Hant",
+    "sourceLanguage": "en"
+  },
+  "counts": {
+    "videos": 54,
+    "articles": 11,
+    "cues": 5301
+  },
+  "lectures": [
+    {
+      "lectureId": "22876440",
+      "title": "Course Video",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/22876440.json",
+      "sha256": "775e034ca81361e384440a73ca15e6b2009d8d8af2c8f65038b9e6136c2d4cea",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "22876444",
+      "title": "Important Notes",
+      "section": 1,
+      "status": "complete",
+      "path": "lectures/22876444.json",
+      "sha256": "c0e69e15c599aa41210534f15d1785139b039b32b3bc0d8498d879e362017b1c",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "46657747",
+      "title": "Join Our Discord Community!",
+      "section": 1,
+      "status": "article"
+    },
+    {
+      "lectureId": "22876474",
+      "title": "Create Project and Required Files",
+      "section": 2,
+      "status": "complete",
+      "path": "lectures/22876474.json",
+      "sha256": "f96a46f39a01d45e6a38da7ae0203b246358786f177fbf8a1fddfd83915b27dd",
+      "cueCount": 62
+    },
+    {
+      "lectureId": "22876448",
+      "title": "Files",
+      "section": 2,
+      "status": "article"
+    },
+    {
+      "lectureId": "23422344",
+      "title": "Introduction",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/23422344.json",
+      "sha256": "16be7781ab1648663db6e75030cb740cbaa99d276eb98eac7a9455030f4a26af",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "22888132",
+      "title": "Waypoint Class",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/22888132.json",
+      "sha256": "a52e2cd186fbe155c55ef260e2815b607dc729f085228508c4f0fec9c2a21b9d",
+      "cueCount": 100
+    },
+    {
+      "lectureId": "22895736",
+      "title": "Waypoint Editor",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/22895736.json",
+      "sha256": "178db9d7da07f1adf91e7faaba035451620b68bc8f6b4b383b9af4d5fad61d9d",
+      "cueCount": 184
+    },
+    {
+      "lectureId": "22895742",
+      "title": "Spawner Class",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/22895742.json",
+      "sha256": "48f244a5833aae52a022d86197f55d5523e62cc0ad822816b5c274f14b8e698c",
+      "cueCount": 109
+    },
+    {
+      "lectureId": "22896394",
+      "title": "Object Pooler",
+      "section": 3,
+      "status": "complete",
+      "path": "lectures/22896394.json",
+      "sha256": "e0a84aa640560944ae496323b7f0da944aabb3cda062a9b455c4a7f9d92a3309",
+      "cueCount": 138
+    },
+    {
+      "lectureId": "22898118",
+      "title": "Section 3 Project",
+      "section": 3,
+      "status": "article"
+    },
+    {
+      "lectureId": "23399069",
+      "title": "Introduction",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/23399069.json",
+      "sha256": "86af5d50374139edd6b7e3627112d6dc94e4cd9b9c8bb13005d2ab0f015e07ac",
+      "cueCount": 23
+    },
+    {
+      "lectureId": "22898160",
+      "title": "Create Enemies",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/22898160.json",
+      "sha256": "af98800ac7e9d7e536685cd819edf7a5472294c9d368581e0628773ce6bf0c8a",
+      "cueCount": 140
+    },
+    {
+      "lectureId": "22898166",
+      "title": "Move Enemy",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/22898166.json",
+      "sha256": "f47731a466358eb9992854d87e9de72f668636389b45954565ca430d85290ff7",
+      "cueCount": 149
+    },
+    {
+      "lectureId": "22971554",
+      "title": "Enemy Reach Final Position",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/22971554.json",
+      "sha256": "cafeef9e4f0364ed316dc3436c98e9b3a53300885fc70af637af2dfabcc9a922",
+      "cueCount": 107
+    },
+    {
+      "lectureId": "22979508",
+      "title": "Spawn new Enemies",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/22979508.json",
+      "sha256": "f33c20093bc277a4b71fc60600b92fc1cf97265029c5ed0bd79800289969c773",
+      "cueCount": 73
+    },
+    {
+      "lectureId": "22979824",
+      "title": "Enemy Waves",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/22979824.json",
+      "sha256": "de6d0355dd4ec96c98a9403902e21b1542b91ccd9ca047a611eb7e58b6681bcf",
+      "cueCount": 63
+    },
+    {
+      "lectureId": "22979514",
+      "title": "Enemy Health",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/22979514.json",
+      "sha256": "0c59f17ab33627c38cf9b8433a82843c4a2463a4ee4c1b265c78a8e0cfbef529",
+      "cueCount": 166
+    },
+    {
+      "lectureId": "23020844",
+      "title": "Enemy Killed Event",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/23020844.json",
+      "sha256": "ec26560ec5ab3e71b83d3dfd2310c53645b736fdcfd37ce95abcf62b1b6b572f",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "22979516",
+      "title": "Enemy Animations",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/22979516.json",
+      "sha256": "213af0c313c4c7dc4a4ac2ecb2cbfdefba744cbf98bb88f90291b34a773fa315",
+      "cueCount": 220
+    },
+    {
+      "lectureId": "22979520",
+      "title": "Enemy Rotation",
+      "section": 4,
+      "status": "complete",
+      "path": "lectures/22979520.json",
+      "sha256": "39c39a8d5b7930713792589b4440fdc93246b2727eabbebc07b2a40e5f6dd695",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "22979518",
+      "title": "Section 4 Project",
+      "section": 4,
+      "status": "article"
+    },
+    {
+      "lectureId": "23399263",
+      "title": "Introduction",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/23399263.json",
+      "sha256": "cf3b39ece8162f98f3df7161423c39452ead0a96528c075b63f6477c9bcc9ef9",
+      "cueCount": 36
+    },
+    {
+      "lectureId": "23021706",
+      "title": "Create Turrets",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/23021706.json",
+      "sha256": "b04bf830a750a98f80282f5254669a9edfb57369c6c5f76729d7fe72a40bcb57",
+      "cueCount": 70
+    },
+    {
+      "lectureId": "23137448",
+      "title": "Rotate Towards Enemy",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/23137448.json",
+      "sha256": "1e15bfa02eec34230013cca41e2af353d2263f8c4391fbcfc5b292875d2c940d",
+      "cueCount": 122
+    },
+    {
+      "lectureId": "23140518",
+      "title": "Turret Projectiles",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/23140518.json",
+      "sha256": "2d45d05ed995750a984b828b85022adb7cc21c5d6bf813c68744f53169096a3b",
+      "cueCount": 180
+    },
+    {
+      "lectureId": "23141872",
+      "title": "Damage Enemy",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/23141872.json",
+      "sha256": "e06064df3515da0291694763d5a3cb61c5a4e1e4c41385bf634bb30e3a6dfd7b",
+      "cueCount": 97
+    },
+    {
+      "lectureId": "23141888",
+      "title": "Show Damage Amount",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/23141888.json",
+      "sha256": "8ec6548ee65d70a34b34bc677fd8663fe2a42d00d4a54f9c54b9291cdba8d4a7",
+      "cueCount": 197
+    },
+    {
+      "lectureId": "23145498",
+      "title": "Singleton Pattern",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/23145498.json",
+      "sha256": "b50c56f730d1667e5f00915667d0960a9ad7094213675a9d8c0f05fe72ac1657",
+      "cueCount": 52
+    },
+    {
+      "lectureId": "23145724",
+      "title": "Create More Turrets",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/23145724.json",
+      "sha256": "5612caf448fb6f61e3b47a1959eb61f3487ef7ca1477b05bed378d1aee73d816",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "23155870",
+      "title": "Create Machine Turrets",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/23155870.json",
+      "sha256": "065615ea4f5d0160d422605dd042dc1aed07fa7340962b14365d4fa5793509e2",
+      "cueCount": 204
+    },
+    {
+      "lectureId": "23145728",
+      "title": "Create Tank",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/23145728.json",
+      "sha256": "25dd4aa175fb1d6f14e99b75593bd4ec63baeae89816acb8a321268dbd3f7487",
+      "cueCount": 84
+    },
+    {
+      "lectureId": "23399415",
+      "title": "Machine Projectile",
+      "section": 5,
+      "status": "complete",
+      "path": "lectures/23399415.json",
+      "sha256": "63ea39c45d7914ca9dfdf5a99b8770174cde00f70a575b62c23759e5c0e026f0",
+      "cueCount": 17
+    },
+    {
+      "lectureId": "23171292",
+      "title": "Section 5 Project",
+      "section": 5,
+      "status": "article"
+    },
+    {
+      "lectureId": "23399379",
+      "title": "Introduction",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/23399379.json",
+      "sha256": "f89d505075d7ffe6e36872efb165e87238aef934e5a40850f88eddbf3ab36c49",
+      "cueCount": 24
+    },
+    {
+      "lectureId": "23145718",
+      "title": "Upgrade Class",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/23145718.json",
+      "sha256": "8324cee5bd078c9683552786fddab264fb48d003598170d27905d7c89ddcbdc2",
+      "cueCount": 79
+    },
+    {
+      "lectureId": "23171294",
+      "title": "Currency System",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/23171294.json",
+      "sha256": "9c86c980df051255abe7ff0d1faaa9f6f9bca2893d245bd87e54e92a268cd082",
+      "cueCount": 116
+    },
+    {
+      "lectureId": "23174390",
+      "title": "Create Prefabs",
+      "section": 6,
+      "status": "complete",
+      "path": "lectures/23174390.json",
+      "sha256": "fe75e69c8204aeda6d1f264ec6391d4f798e2e39ae08be947a6cf9ee9994d67b",
+      "cueCount": 77
+    },
+    {
+      "lectureId": "23171296",
+      "title": "Section 6 Project",
+      "section": 6,
+      "status": "article"
+    },
+    {
+      "lectureId": "23399381",
+      "title": "Introduction",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/23399381.json",
+      "sha256": "2c6a2debd0fa803d2d72435159839c41c1457c0193f5f6353e1984dd1bc59068",
+      "cueCount": 19
+    },
+    {
+      "lectureId": "23178034",
+      "title": "Create Map with Rule Tile",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/23178034.json",
+      "sha256": "ba258ada9e3547ca99e1ea5812752fdf8a19f717eb90f9f7c2f686ebb055e017",
+      "cueCount": 179
+    },
+    {
+      "lectureId": "23186378",
+      "title": "Challenge: Create your Map",
+      "section": 7,
+      "status": "complete",
+      "path": "lectures/23186378.json",
+      "sha256": "85b913d91ba60e19c8e4b77cb429f5763ac4580cf2e34f2a7ad4c9c65878250b",
+      "cueCount": 3
+    },
+    {
+      "lectureId": "23178036",
+      "title": "Section 7 Project",
+      "section": 7,
+      "status": "article"
+    },
+    {
+      "lectureId": "23399447",
+      "title": "Introduction",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/23399447.json",
+      "sha256": "32bae51a0d4b3446353c202c1463077dd711c83633886f4e3e7fe7bb29f993bd",
+      "cueCount": 29
+    },
+    {
+      "lectureId": "23190276",
+      "title": "Create Turrets Panel",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/23190276.json",
+      "sha256": "be17af13557754b9536749e9d4295e1df011c23da5c0f35697f1d0f94b54611e",
+      "cueCount": 175
+    },
+    {
+      "lectureId": "23141896",
+      "title": "Load Turrets",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/23141896.json",
+      "sha256": "fd24ab8029994c2f5fe201ae7d7dea809ed9f5b3f83ea6ba929786b1e3e59e42",
+      "cueCount": 111
+    },
+    {
+      "lectureId": "23191468",
+      "title": "Place Turrets",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/23191468.json",
+      "sha256": "8c9f887b1045e919f73f6a77d6e4885604bc9c2f23c44b06747fe56151a63fe9",
+      "cueCount": 190
+    },
+    {
+      "lectureId": "23145742",
+      "title": "Upgrade Turret on Node",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/23145742.json",
+      "sha256": "41b880835142707073b8a7925fdb8058777e94d787f2510b137b93519fb708b3",
+      "cueCount": 162
+    },
+    {
+      "lectureId": "23145732",
+      "title": "Sell Turrets",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/23145732.json",
+      "sha256": "3e1f9b18bf6def012ed3826d9d757e6c127c1fc75454535b7ea6924a28c0c29d",
+      "cueCount": 78
+    },
+    {
+      "lectureId": "23174280",
+      "title": "More UI",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/23174280.json",
+      "sha256": "31bd5b68d1b437d279a8d7f28847855cebe5423dcd7bf1820c7321fa01a4304f",
+      "cueCount": 228
+    },
+    {
+      "lectureId": "23415128",
+      "title": "Sell Value",
+      "section": 8,
+      "status": "complete",
+      "path": "lectures/23415128.json",
+      "sha256": "4e337b70979180376a824910f7f652e803ced03de9b671a0ea393620f7487b71",
+      "cueCount": 12
+    },
+    {
+      "lectureId": "23200460",
+      "title": "Section 8 Project",
+      "section": 8,
+      "status": "article"
+    },
+    {
+      "lectureId": "23399449",
+      "title": "Introduction",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/23399449.json",
+      "sha256": "27c3c37ec2a3ac755015551f469eb2fd05527478c10e863f65062ba35e2aa34e",
+      "cueCount": 37
+    },
+    {
+      "lectureId": "23207000",
+      "title": "Create Achievements UI",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/23207000.json",
+      "sha256": "69eecd4ad0d5e72088d1c187709f84f3f6688ec524201f40779900fdf1d1d32a",
+      "cueCount": 149
+    },
+    {
+      "lectureId": "23206994",
+      "title": "Achievements ScriptableObjects",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/23206994.json",
+      "sha256": "490bd314eff6527e21ea220ac4676fe9a93ff6a9336a2e01f9448a45ae109ed9",
+      "cueCount": 74
+    },
+    {
+      "lectureId": "23207006",
+      "title": "Load Achievements",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/23207006.json",
+      "sha256": "0a7816288c2aececc277b2ecba86ee7d606f5255dcf37e316e863f79ff4a6f65",
+      "cueCount": 104
+    },
+    {
+      "lectureId": "23207008",
+      "title": "Add Progress",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/23207008.json",
+      "sha256": "6afbbea46a07639f7e0a1f72f3ab128c23b1ea415922ddca2713ed2ffcf25974",
+      "cueCount": 215
+    },
+    {
+      "lectureId": "23207710",
+      "title": "Unlock Achievements",
+      "section": 9,
+      "status": "complete",
+      "path": "lectures/23207710.json",
+      "sha256": "b3164e1bfb9c39ac36c591aaafe6b80d9b07ecb219caf47d19e78f113a2015e2",
+      "cueCount": 129
+    },
+    {
+      "lectureId": "23200496",
+      "title": "Section 9 Project",
+      "section": 9,
+      "status": "article"
+    },
+    {
+      "lectureId": "23207964",
+      "title": "Spawn Multiple Enemies",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/23207964.json",
+      "sha256": "485da2559cb28237ca99dbb96d1ab6497a437e85082485559a3db59627692a72",
+      "cueCount": 76
+    },
+    {
+      "lectureId": "23200490",
+      "title": "Add Game Speed Controls",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/23200490.json",
+      "sha256": "76d9aba505e87b31192e392142d03db8b30c290430fe2f3f877f28a300649a15",
+      "cueCount": 55
+    },
+    {
+      "lectureId": "23208062",
+      "title": "Game Over Panel",
+      "section": 10,
+      "status": "complete",
+      "path": "lectures/23208062.json",
+      "sha256": "5663c529937ee74946eccdc20d4ba8ddc39fb2da919d043bf6dc1487d1b28905",
+      "cueCount": 134
+    },
+    {
+      "lectureId": "23174358",
+      "title": "Thank you for taking this course",
+      "section": 11,
+      "status": "complete",
+      "path": "lectures/23174358.json",
+      "sha256": "5c0d46d9e1615e12ebbc2c063a65cd377286d2d0ce67a989760758da5db87590",
+      "cueCount": 10
+    },
+    {
+      "lectureId": "23174364",
+      "title": "Final Project Files",
+      "section": 11,
+      "status": "article"
+    },
+    {
+      "lectureId": "23174368",
+      "title": "Continue learning with this courses",
+      "section": 11,
+      "status": "article"
+    }
+  ]
+}
